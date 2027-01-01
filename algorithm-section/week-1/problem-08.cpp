@@ -1,11 +1,11 @@
 #include <iostream>
 
 int main(){
-    int t, h, m;
-    std::cin >> t;
-    h = t / 3600;
-    m = (t - 3600 * h ) / 60;
-    t = t % 60;
-    std::cout << h << " " << m << " " << t;
+    int a, b, c;
+    std::cin >> a >> b >> c;
+
+    if((c < a + b) && (b < a + c) && (a < c + b)) std::cout << "YES";
+    else std::cout << "NO";
+
     return 0;
 }

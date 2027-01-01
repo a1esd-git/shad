@@ -1,10 +1,11 @@
 #include <iostream>
 
 int main(){
-    int y;
-    std::cin >> y;
-
-    if (y % 400 == 0 || (y % 4 == 0 && y % 100 != 0)) std::cout << 29;
-    else std::cout << 28;
+    int t, h, m;
+    std::cin >> t;
+    h = t / 3600;
+    m = (t - 3600 * h ) / 60;
+    t = t % 60;
+    std::cout << h << " " << m << " " << t;
     return 0;
 }
